@@ -23,3 +23,15 @@ java11
 ```
 Reload `.bashrc` by running `source .bashrc`.
 
+## Maven
+run `brew update` following by `brew install maven`.
+Update `.bashrc` with following variables:
+```
+export M2_HOME=/usr/local/Cellar/maven/3.6.2/libexec
+export M2=${M2_HOME}/bin
+export PATH=${PATH}:${M2_HOME}/bin
+```
+Optionally add maven options:
+```
+export MAVEN_OPTS='-DsocksProxyHost=127.0.0.1 -DsocksProxyPort=14122 -DsocksNonProxyHosts=127.0.0.1|dl.bintray.com|repo.maven.apache.org'
+```
